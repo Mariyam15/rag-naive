@@ -30,10 +30,10 @@ python naive_rag.py
 Type a question. The program prints the retrieved chunks and then the answer. Type `quit` to stop.
 
 ## Document collection
-Describe your PDFs here (name, topic, number of pages).
+7 things
 
 ## Sample output
-Add screenshots or pasted output of 3-4 questions here.
+<img width="668" height="342" alt="image" src="https://github.com/user-attachments/assets/cd0e0016-1cf9-4be3-ae6f-17c5ac161fbc" />
 
 ## Limitation
 Naive RAG only uses vector similarity, so it can miss exact keywords such as names or section numbers. See the hybrid RAG repository for a fix.
